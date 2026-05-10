@@ -30,22 +30,22 @@ export class Home {
       src: 'assets/images/WhatsApp Image 2026-05-08 at 10.30.05 PM.jpeg',
       title: 'The Dawn',
     },    {
-      src: 'src/assets/images/HERSÉxANIKI.png',
+      src: 'assets/images/HERSÉxANIKI.png',
       title: 'HERSÉxANIKI',
     },    {
-      src: 'src/assets/images/in gotham.webp',
+      src: 'assets/images/in gotham.webp',
       title: 'In Gotham',
     },    {
-      src: 'src/assets/images/Knight of the Hadal.webp',
+      src: 'assets/images/Knight of the Hadal.webp',
       title: 'KOTH',
     },    {
-      src: 'src/assets/images/made for mumma.png',
+      src: 'assets/images/made for mumma.png',
       title: 'For Maa',
     },    {
-      src: 'src/assets/images/Nefertiti eye nebula with small cluster of stars.png',
+      src: 'assets/images/Nefertiti eye nebula with small cluster of stars.png',
       title: 'Nefertiti',
     },    {
-      src: 'src/assets/images/nulldefault.png',
+      src: 'assets/images/nulldefault.png',
       title: 'null_default',
     },
   ];
