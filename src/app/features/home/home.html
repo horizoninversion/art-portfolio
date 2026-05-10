@@ -1,0 +1,51 @@
+﻿<main class="home-page">
+    <section class="hero">
+        <h1>Quasi's Portfolio</h1>
+        <p class="hero-text">
+            Shit from Shroom doom.
+        </p>
+        <div class="hero-actions">
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </section>
+
+
+
+    <section id="work" class="section work-section">
+        <h2>Selected work</h2>
+        <div class="work-grid">
+            <button *ngFor="let image of images" class="work-card" type="button" (click)="openImage(image)">
+                <div class="work-thumb">
+                    <img [src]="image.src" [alt]="image.title" />
+                </div>
+                <div class="work-copy">
+                    <h3>{{ image.title }}</h3>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <section id="about" class="section about-section">
+        <h2>About</h2>
+        <p>
+            Visual artist, designer, video editor..... working with subtle emotions, quiet color, and thoughtful
+            composition.
+        </p>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2>Contact</h2>
+        <p></p>
+        <a href="https://www.instagram.com/cqs_63/">Instagram - celes_quasi</a>
+        <p>Based in Jaipur. Available for commissions, freelance work, and creative collaborations.</p>
+    </section>
+
+    <div class="lightbox" *ngIf="selectedImage" (click)="closeImage()">
+        <div class="lightbox-panel" (click)="$event.stopPropagation()">
+            <button class="close-button" type="button" (click)="closeImage()" aria-label="Close">×</button>
+            <img [src]="selectedImage.src" [alt]="selectedImage.title" />
+            <p>{{ selectedImage.title }}</p>
+        </div>
+    </div>
+</main>
