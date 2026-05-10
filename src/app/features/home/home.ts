@@ -27,24 +27,26 @@ export class Home {
       title: 'The Centre',
     },
     {
-      src: 'assets/images/WhatsApp Image 2026-05-08 at 10.30.05 PM.jpeg',
-      title: 'The Dawn',
-    },    {
       src: 'assets/images/HERSÉxANIKI.png',
       title: 'HERSÉxANIKI',
-    },    {
+    },
+    {
       src: 'assets/images/in gotham.webp',
       title: 'In Gotham',
-    },    {
+    },
+    {
       src: 'assets/images/Knight of the Hadal.webp',
       title: 'KOTH',
-    },    {
+    },
+    {
       src: 'assets/images/made for mumma.png',
       title: 'For Maa',
-    },    {
+    },
+    {
       src: 'assets/images/Nefertiti eye nebula with small cluster of stars.png',
       title: 'Nefertiti',
-    },    {
+    },
+    {
       src: 'assets/images/nulldefault.png',
       title: 'null_default',
     },
